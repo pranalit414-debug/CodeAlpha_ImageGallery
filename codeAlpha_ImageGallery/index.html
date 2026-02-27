@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Image Gallery</h2>
+
+<div class="buttons">
+  <button onclick="filterImages('all')">All</button>
+  <button onclick="filterImages('nature')">Nature</button>
+  <button onclick="filterImages('cars')">Cars</button>
+  <button onclick="filterImages('animals')">Animals</button>
+</div>
+
+<div class="gallery">
+  <img src="images/1.jpg" class="nature" onclick="openLightbox(0)">
+  <img src="images/2.jpg" class="cars" onclick="openLightbox(1)">
+  <img src="images/3.jpg" class="animals" onclick="openLightbox(2)">
+  <img src="images/4.jpg" class="nature" onclick="openLightbox(3)">
+</div>
+
+<div class="lightbox" id="lightbox">
+  <span onclick="closeLightbox()">X</span>
+  <button onclick="prev()">&lt;</button>
+  <img id="lightbox-img">
+  <button onclick="next()">&gt;</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

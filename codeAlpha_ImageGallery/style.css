@@ -1,0 +1,53 @@
+body {
+  text-align: center;
+  font-family: Arial;
+}
+
+.buttons button {
+  padding: 10px 20px;
+  margin: 10px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  cursor: pointer;
+}
+
+.lightbox {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+}
+
+.lightbox img {
+  width: 60%;
+  margin-top: 10%;
+}
+
+.lightbox span {
+  color: white;
+  font-size: 30px;
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  cursor: pointer;
+}
+
+.lightbox button {
+  font-size: 30px;
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
